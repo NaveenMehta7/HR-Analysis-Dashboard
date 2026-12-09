@@ -1,0 +1,44 @@
+# HR Analytics Dashboard
+
+## Project Overview
+This project is an HR Analytics Dashboard developed using Microsoft Power BI. It provides insights into employee data, workforce distribution, and employee attrition through interactive visualisations and key performance indicators.
+
+## Key Performance Indicators (KPIs)
+- Employee Count
+- Attrition Count
+- Attrition Rate
+- Average Age
+- Average Salary
+- Average Years at Company
+
+## Dashboard Features
+- Attrition analysis by education.
+- Attrition analysis by age group.
+- Attrition analysis by salary slab.
+- Attrition analysis by years at company.
+- Attrition analysis by job role.
+- Gender-wise employee breakdown.
+- Department filters for Human Resources, Research & Development, and Sales.
+
+## Tools & Technologies
+- Microsoft Power BI
+
+## Dashboard Preview
+
+![HR Analytics Dashboard](Screenshots/dashboard-overview.png)
+
+## Project Demo
+A video demonstration of the dashboard is available in this repository:
+
+`HR-Analytics-Dashboard-Demo.mp4`
+
+## Learning Outcomes
+- Understanding employee attrition patterns.
+- Analysing workforce data.
+- Creating interactive dashboards using Power BI.
+- Presenting HR insights through data visualisation.
+
+## Author
+**Naveen Mehta**
+
+GitHub: https://github.com/NaveenMehta7
